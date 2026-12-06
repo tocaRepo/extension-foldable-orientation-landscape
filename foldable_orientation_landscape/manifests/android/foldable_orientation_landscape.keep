@@ -1,0 +1,4 @@
+-keep,allowoptimization class com.tocarepo.foldableorientationlandscape.AndroidOrientation {
+    public static void attach(android.app.Activity);
+    public static void detach(android.app.Activity);
+}

@@ -1,0 +1,5 @@
+[project]
+title = Foldable Orientation Landscape
+
+[library]
+include_dirs = foldable_orientation_landscape
