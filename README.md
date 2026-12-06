@@ -4,7 +4,7 @@ Keep landscape on Android phones and folded covers. Let Android follow the user'
 
 ## Install
 
-Add the release archive to **Project → Dependencies**, using the next available dependency slot. Keep a landscape design resolution and leave **Display → Dynamic Orientation** disabled so Defold's stock launcher starts in landscape. Fetch libraries and rebuild for Android.
+Add the release archive to **Project → Dependencies**, using the next available dependency slot. Keep a landscape design resolution and enable **Display → Dynamic Orientation** so Defold's stock launcher starts with `fullUser`. The extension applies the compact landscape lock when it starts. Fetch libraries and rebuild for Android.
 
 ```ini
 [project]
@@ -13,10 +13,10 @@ dependencies#0 = https://github.com/tocaRepo/extension-foldable-orientation-land
 [display]
 width = 1280
 height = 720
-dynamic_orientation = 0
+dynamic_orientation = 1
 ```
 
-If your project supplies a custom Android manifest, keep `com.dynamo.android.DefoldActivity` resizable with `android:screenOrientation="userLandscape"` and the normal Defold configuration-change handling.
+If your project supplies a custom Android manifest, keep `com.dynamo.android.DefoldActivity` resizable with `android:screenOrientation="fullUser"` and the normal Defold configuration-change handling.
 
 ## Orientation policy
 
